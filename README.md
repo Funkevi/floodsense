@@ -6,7 +6,7 @@ For example, the German sample contains a bridge with no flood label. Look at th
 
 **Windows development preview** · [How to use](docs/HOW_TO_USE.md) · [Five-minute walkthrough](#first-walkthrough) · [Local build](docs/RELEASE.md) · [Help](#help)
 
-There is no public download. In the prepared project, run `.\scripts\run.ps1 desktop` from PowerShell or open `dist/windows/GeoRescueAI/GeoRescueAI.exe`. The [setup guide](docs/HOW_TO_USE.md) explains how to prepare the real sample.
+There is no public download. This repository holds the source code and documentation. The app packages and source data are not included. In the prepared project, run `.\scripts\run.ps1 desktop` from PowerShell or open `dist/windows/GeoRescueAI/GeoRescueAI.exe`. The [setup guide](docs/HOW_TO_USE.md) explains how to prepare the real sample.
 
 ![Light theme showing linked before and after satellite views of Germany with a bridge selected](docs/images/overview.png)
 
@@ -66,5 +66,5 @@ flowchart LR
 
 [Architecture](docs/ARCHITECTURE.md) · [Validation](docs/VALIDATION.md) · [Acceptance](docs/acceptance.md) · [Data card](docs/DATA_CARD.md) · [Model card](docs/MODEL_CARD.md) · [Origins](ORIGIN.md)
 
-The screenshots adapt SpaceNet Partners imagery and labels, © Maxar, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include alignment, overlay and cropping in the application. No source-code license has been granted here. Public distribution remains pending review.
+The screenshots adapt SpaceNet Partners imagery and labels, © Maxar, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include alignment, overlay and cropping in the application. No source-code license has been granted here. The app packages are not published until their review is finished.
 
