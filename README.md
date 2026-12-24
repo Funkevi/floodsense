@@ -9,7 +9,23 @@ Compare satellite images from before and after a flood to decide which roads and
 > [!NOTE]
 > This is a research preview. The repository holds the source code, tests and documentation. There is no app download yet, and FloodSense must not be used to decide whether a road is safe.
 
-[Features](#features) · [Screenshots](#screenshots) · [Results](#results) · [Proof](#proof) · [Architecture](#architecture) · [Get started](#get-started) · [Limits](#limits) · [Credits](#credits)
+[Demo](#demo) · [Features](#features) · [Screenshots](#screenshots) · [Results](#results) · [Proof](#proof) · [Architecture](#architecture) · [Get started](#get-started) · [Limits](#limits) · [Credits](#credits)
+
+## Demo
+
+[![Play the FloodSense demo video](demo/poster.jpg)](demo/floodsense-demo.mp4)
+
+**[Watch the video](demo/floodsense-demo.mp4)** (4:09, no sound) or see [all 19 screenshots](demo/README.md).
+
+| Place | Data | Flooded road | Checked |
+|---|---|---:|---:|
+| Germany, tile 0_41_59 | SpaceNet 8, July 2021 flood. The app's own tile | 2,446.5 m | 20 roads, 82 buildings |
+| Germany, tile 0_40_59 | SpaceNet 8, same flood, new tile | 393.0 m | 12 roads, 73 buildings |
+| Louisiana, tile 0_21_21 | SpaceNet 8, Hurricane Ida, 2021 | 2,526.1 m | 13 roads, 111 buildings |
+
+Flood labels come from SpaceNet analysts. FloodSense measures them and does not predict flooding.
+
+The app is built for one fixed sample. The other places ran in separate copies with the sample settings changed and the calculations left as they are.
 
 ## Features
 
@@ -149,6 +165,7 @@ Setup on a second computer has not been tested yet. The [user guide](docs/HOW_TO
 
 ```text
 configs/     the fixed sample and its checksums
+demo/        video and screenshots from runs on three datasets
 docs/        guide, architecture, validation, checklist, screenshots
 packaging/   Windows launcher and installer source
 scripts/     setup, download and run commands
@@ -181,6 +198,6 @@ Folder and program names keep the project's original name, GeoRescue-AI.
 
 ## Credits
 
-Imagery and labels: SpaceNet Partners, © Maxar, [SpaceNet 8](https://spacenet.ai/sn8-challenge/), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The screenshots adapt this material by aligning, cropping and drawing over it, and are shared under the same licence.
+Imagery and labels: SpaceNet Partners, © Maxar, [SpaceNet 8](https://spacenet.ai/sn8-challenge/), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The screenshots and the demo video adapt this material by aligning, cropping and drawing over it, and are shared under the same licence.
 
 No licence has been chosen for the source code yet, so please ask before reusing it. Libraries keep their own licences. See [origins](ORIGIN.md).
