@@ -55,7 +55,7 @@ Type a factual observation and click **Save note**. Reopen the same run to see i
 
 ## Local Windows build
 
-The internal filenames remain GeoRescueAI.exe and GeoRescueAI-Setup-x64.exe. Use only a locally built, verified package. No public release is available. The portable folder is dist/windows/GeoRescueAI. Keep its runtime alongside the EXE. The installer needs FloodSense-0.1.4.zip beside it. It installs to installed/FloodSense-0.1.4 under this project. Open GeoRescueAI.exe there. The package reads the same project runs. Raw imagery is excluded. After fetching the sample, use the EXE with the pilot argument to process it, then launch normally. Do not bypass Windows warnings.
+The internal filenames remain GeoRescueAI.exe and GeoRescueAI-Setup-x64.exe. Use only a locally built, verified package. No public release is available. The portable folder is dist/windows/GeoRescueAI. Keep its runtime alongside the EXE. The installer needs FloodSense-0.1.5.zip beside it. It installs to installed/FloodSense-0.1.5 under this project. Open GeoRescueAI.exe there. The package reads the same project runs. Raw imagery is excluded. After fetching the sample, use the EXE with the pilot argument to process it, then launch normally. Do not bypass Windows warnings.
 
 ## Recovery and maintenance
 

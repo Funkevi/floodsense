@@ -6,7 +6,7 @@ using System.Security.Cryptography;
 using System.Windows.Forms;
 using System.Reflection;
 [assembly:AssemblyTitle("FloodSense")]
-[assembly:AssemblyVersion("0.1.4.0")]
+[assembly:AssemblyVersion("0.1.5.0")]
 class GeoRescueLauncher {
  const string root=@"D:\Chatgpt projects\GeoRescue-AI";
  static string home=AppDomain.CurrentDomain.BaseDirectory.TrimEnd('\\');
@@ -33,9 +33,9 @@ class GeoRescueLauncher {
    Environment.SetEnvironmentVariable("OPENBLAS_NUM_THREADS","1");
    Environment.SetEnvironmentVariable("CUDA_VISIBLE_DEVICES","-1");
 #if SETUP
-   string dest=Check(root+@"\installed\FloodSense-0.1.4");
+   string dest=Check(root+@"\installed\FloodSense-0.1.5");
    string tmp=Check(dest+".partial");
-   string archive=Check(home+@"\FloodSense-0.1.4.zip");
+   string archive=Check(home+@"\FloodSense-0.1.5.zip");
    if(Directory.Exists(dest)||Directory.Exists(tmp))throw new IOException("Install folder already exists. Existing files preserved.");
    if(new DriveInfo("D").AvailableFreeSpace<1500000000)throw new IOException("Insufficient storage");
    using(var file=File.OpenRead(archive)){

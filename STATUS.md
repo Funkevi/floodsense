@@ -1,3 +1,9 @@
+# FloodSense 0.1.5 · 2026-12-25
+
+Built, installed and checked on this computer. See [release notes](docs/RELEASE.md) and the [checklist](docs/acceptance.md). Open work needs a clean Windows account or outside data, as listed there.
+
+## Earlier status
+
 # FloodSense 0.1.3 · local preview
 
 Revision 3 SHA-256 6834033406DD167CCDEEFC1D7ECCA20F91F2122FC9DFE264A20502602627512E. Working directory D:\Chatgpt projects\GeoRescue-AI. G0 local checks passed. G1 chronology blocked. Later individual software checks passed without clearing the research gates. No publication. Planned repository Funkevi/floodsense.

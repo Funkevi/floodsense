@@ -23,5 +23,13 @@ class Palette(unittest.TestCase):
     def test_header_and_overlay(self):
         for color in ['#FF973D','#66AEFF','#FFFFFF']:
             self.assertGreaterEqual(contrast(color,'#071A33'),4.5)
-        self.assertGreaterEqual(contrast('#FFFFFF','#285174'),4.5)
-        self.assertGreaterEqual(contrast('#FF973D','#132e4e'),3)
+        self.assertGreaterEqual(contrast('#FFFFFF','#1458C8'),4.5)
+        self.assertGreaterEqual(contrast('#09254A','#FFFFFF'),4.5)
+        self.assertGreaterEqual(contrast('#FFAB67','#1458C8'),3)
+    def test_side_panel(self):
+        rule=re.search(r'\naside\{([^}]*)\}',safe('web/style.css').read_text()).group(1)
+        p=dict(re.findall(r'--([a-z]+):(#[a-fA-F0-9]{6})',rule))
+        for a,b in [('text','surface'),('muted','surface'),('error','surface'),('on','primary'),('onpick','pick'),('text','control'),('text','hover')]:
+            self.assertGreaterEqual(contrast(p[a],p[b]),4.5,(a,b))
+        for a in ('focus','line','orange','primary'):
+            self.assertGreaterEqual(contrast(p[a],p['surface']),3,a)

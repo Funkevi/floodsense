@@ -27,6 +27,8 @@ def launch(capture=False):
     app.setWindowIcon(QIcon(str(bundled('web/FloodSense.ico'))))
     view=QWebEngineView()
     page=QWebEnginePage(profile,view)
+    from .scheme import follow_device_theme
+    follow_device_theme(app,page)
     view.setPage(page)
     view.setWindowTitle('FloodSense')
     view.resize(1320,850)

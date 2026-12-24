@@ -38,3 +38,5 @@ The local service supports GET event, before.png, after.png, reviews and Help un
 | Review report | Planned run ID, source tile and scenario IDs, bridge_level, observed_length_m, unknown_length_m, closure_evidence_id | Must trace claims to dated evidence. Missing closure ID precludes closure claims. |
 
 Only the first three rows are produced. The local notes table uses a composite run, feature ID and integer version key. Times are UTC. A withdrawal is another entry. Theme settings are separate from evidence.
+
+src/geoai/scheme.py passes a live Windows light or dark change to the open desktop page.

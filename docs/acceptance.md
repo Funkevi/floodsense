@@ -14,15 +14,15 @@ All rows apply to version 0.1.2. Commands run from the project root. Test means 
 | G5 / GeoRescue-05 | Bridge and missing label | Test | Unknown, review required | Real bridge unconfirmed, withheld flood label unknown | tests/test_pilot.py | verified |
 | GeoRescue-05 seam | Union and duplicate checks | Test | Continuous line, unique IDs | Primitive checks pass, multi-tile pipeline untested | tests/test_pilot.py | pending |
 | GeoRescue-06 remaining | Probability TIFF, queue and scenario CSVs, review report | Pilot | Evidence-backed outputs | No model or reviewed graph, omitted | ARCHITECTURE.md | blocked |
-| G6 | Local UI and notes | Test, capture | Version conflict and restart | Database reopen and stale write tested. Independent browser evidence in 2026-12-23 row | images/overview.png | pending |
+| G6 | Local UI and notes | Test, capture | Version conflict and restart | Stale write, reopen, undo and draft recovery passed in 0.1.5 | tests/matrix.py | verified |
 | UI1 | Appearance | Capture | Light and dark retain selection | Same bridge, zoom and measurements, System preference restored | images/dark.png | verified |
 | UI2 | Responsive view | Capture | No page overflow | 360 px and 200% fit | images/narrow.png, images/zoomed.png | verified |
 | UI3 | Comparison and navigation | Capture | Slider, next unknown road, building, results | All rendered | images/comparison.png, images/exports.png | verified |
-| UI4 | Additional interaction checks | Manual pending | System change, relaunch, keyboard, blocked storage, long names, mid-job changes, export parity, cancellation | Not fully exercised | HOW_TO_USE.md | pending |
+| UI4 | Additional interaction checks | Manual pending | System change, relaunch, keyboard, blocked storage, long names, mid-job changes, export parity, cancellation | 0.1.5 passed live system theme, relaunch, keyboard, blocked storage, 500 character notes, failed save and recovery, export parity and a stopped pilot run. The app has no background jobs, so mid-job changes do not apply | tests/matrix.py, tests/scheme_check.py, tests/lifecycle.py, tests/cancel.py, scripts/webcheck.py | verified |
 | G7 local | Checksum and install | Setup quiet, EXE check, capture | Local launch | Three hashes matched, installer and installed capture exit 0 | dist/windows/SHA256SUMS.txt | verified |
 | G7 release | Clean account and lifecycle | Manual pending | Offline replay, update, rollback, removal | Same workstation only, unsigned, redistribution review open | RELEASE.md | pending |
 | G8 | Operational use | Independent review | Tolerances and approval | Missing independent observations and approval | VALIDATION.md | blocked |
-| Docs | Navigation | Local path scan | Existing files | 41 local targets resolved before final ledger, diagram rendering untested | README.md | pending |
+| Docs | Navigation | Local path scan | Existing files | Local targets resolve, public links answered on 2026-12-25 and every diagram rendered offline | tests/diagrams.py | verified |
 | 2026-12-22 GeoRescue-01 | Source chronology | network | Fail closed | Missing TIFF times, public catalog 404 | STATUS.md | blocked |
 | GeoRescue-02 | Match reference vectors | test | All original IDs represented | 197 rows, 102 IDs, 22 negative rows have unknown source status | crosswalk.csv | verified |
 | GeoRescue-04/05 | Endpoint graph | network | Preserve components after cuts are rejoined | 115 edge removals and subdivisions verified, 113 + 4 nodes | network-ef1040dde819432fb56cf9c9bb8e5376.json | verified |

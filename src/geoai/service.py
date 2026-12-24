@@ -4,8 +4,10 @@ from .paths import safe,digest,ROOT
 from pathlib import Path
 
 def bundled(p):
-    folder=Path(__file__).resolve().parents[2]
-    return safe(str((folder/p).relative_to(ROOT)))
+    # The program folder may contain spaces, so it is checked here instead of through safe().
+    path=Path(__file__).resolve().parents[2]/p
+    if '..' in Path(p).parts or path.resolve()!=path or not path.is_relative_to(ROOT) or path.stat().st_nlink!=1:raise ValueError('Linked path')
+    return path
 
 def latest():
     runs=safe('runs')
