@@ -13,9 +13,9 @@ Compare satellite images from before and after a flood to decide which roads and
 
 ## Demo
 
-[![Play the FloodSense demo video](demo/poster.jpg)](demo/floodsense-demo.mp4)
+![Animated preview of FloodSense running on three datasets, at double speed](demo/preview.gif)
 
-**[Watch the video](demo/floodsense-demo.mp4)** (4:09, no sound) or see [all 19 screenshots](demo/README.md).
+**[Download the full video](https://github.com/Funkevi/floodsense/raw/main/demo/floodsense-demo.mp4)** (mp4, 4:09, 16 MB, no sound) or see [all 19 screenshots](demo/README.md).
 
 | Place | Data | Flooded road | Checked |
 |---|---|---:|---:|

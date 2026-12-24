@@ -1,8 +1,8 @@
 # FloodSense demo
 
-[![Play the FloodSense demo video](poster.jpg)](floodsense-demo.mp4)
+![Animated preview of FloodSense running on three datasets, at double speed](preview.gif)
 
-**[Watch the video](floodsense-demo.mp4)** (4:09, no sound) · [Back to the project](../README.md)
+**[Download the full video](https://github.com/Funkevi/floodsense/raw/main/demo/floodsense-demo.mp4)** (mp4, 4:09, 16 MB, no sound) · [Back to the project](../README.md)
 
 ## What was run
 
@@ -63,4 +63,4 @@ Data: SpaceNet Partners, © Maxar, [SpaceNet 8](https://spacenet.ai/sn8-challeng
 
 Data: SpaceNet Partners, © Maxar, [SpaceNet 8](https://spacenet.ai/sn8-challenge/), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-The video and these pictures are shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), the licence of the source data.
+The video, the preview and these pictures are shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), the licence of the source data.
